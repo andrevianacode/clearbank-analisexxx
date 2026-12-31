@@ -1,0 +1,30 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,5400.00,Salário de janeiro,salario
+2,2026-01-06,CLI001,debito,1750.00,Aluguel,moradia
+3,2026-01-08,CLI002,debito,486.75,"Mercado, feira e padaria",alimentacao
+4,2026-01-10,CLI003,debito,abc,Valor corrompido,compra
+5,2026-01-14,CLI002,credito,1250.40,Projeto de ilustração,servico
+6,2026-01-18,CLI003,debito,159.90,Plano de internet,conta
+7,2026-01-26,CLI001,debito,240.00,Recarga de transporte,transporte
+8,2026-02-02,CLI003,credito,10000.00,Resgate de aplicação,investimento
+9,2026-02-04,,credito,750.00,Transferência sem cliente,transferencia
+10,2026-02-06,CLI002,credito,2800.00,Consultoria,servico
+11,2026-02-10,CLI003,debito,12640.50,Entrada de veículo,compra
+12,2026-02-16,CLI001,debito,473.35,Supermercado,alimentacao
+13,2026-02-21,CLI002,debito,221.15,Energia elétrica,conta
+14,2026-02-27,CLI001,debito,1699.90,Passagem aérea,viagem
+15,2026-02-30,CLI001,debito,875.00,Data inexistente,compra
+16,2026-03-03,CLI004,credito,15250.00,Venda de equipamento,venda
+17,2026-03-05,CLI004,debito,3550.00,Aluguel de estúdio,moradia
+18,2026-03-11,CLI004,debito,5040.90,Compra de câmera,compra
+19,2026-03-15,CLI001,debito,682.40,Mensalidade do curso,educacao
+20,2026-03-19,CLI002,estorno,250.00,Tipo não reconhecido,ajuste
+21,2026-03-22,CLI003,credito,500.00,Reembolso de viagem,reembolso
+22,2026-03-28,CLI003,debito,90.20,Farmácia,saude
+23,2026-04-03,CLI002,credito,5100.00,Pagamento de contrato,servico
+24,2026-04-06,CLI002,debito,2140.15,Fatura do cartão,conta
+25,2026-04-12,CLI001,debito,560.50,Manutenção do carro,transporte
+X26,2026-04-14,CLI003,debito,11000.00,Identificador inválido,transferencia
+27,2026-04-16,CLI001,credito,1500.00,Trabalho de tradução,servico
+28,2026-04-21,CLI003,debito,172.40,Conta de água,conta
+29,2026-04-30,CLI004,debito,230.00,Licença de edição,assinatura
