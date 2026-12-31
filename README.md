@@ -1,12 +1,18 @@
 # Análise financeira com Python para o ClearBank
 
-Se em fevereiro entrou quase o dobro do que em janeiro, como é que fevereiro foi o único mês a fechar no vermelho?
+Neste [notebook](desafio-final.ipynb), mostro como transformar um extrato bancário em um relatório mensal usando Python. A partir de um arquivo CSV, explico como conferir os lançamentos, calcular quanto entrou e saiu a cada mês e identificar as movimentações que merecem uma segunda olhada.
 
-Fui olhar o extrato. Em fevereiro, os créditos somaram R$ 12.800,00. Um único débito, referente à entrada de um veículo, chegou a R$ 12.640,50. A diferença era de R$ 159,50 e ainda faltava descontar o supermercado, a conta de luz e a passagem aérea. Feita a conta, os débitos superaram os créditos em **R$ 2.234,90**.
+Para este desafio da Rocketseat, usei dados fictícios de quatro clientes do ClearBank. Um dos resultados me chamou a atenção.
+
+## Por que fevereiro fechou no vermelho?
+
+Em janeiro entraram R$ 6.650,40. Em fevereiro, R$ 12.800,00. Se entrou quase o dobro, como é que fevereiro foi o único mês em que saiu mais dinheiro do que entrou?
+
+A resposta aparece no extrato. Um dos clientes deu R$ 12.640,50 de entrada na compra de um veículo. A diferença entre o total de créditos e esse único débito era de R$ 159,50. E ainda faltava descontar o supermercado, a conta de luz e a passagem aérea. Feita a conta, os débitos superaram os créditos em **R$ 2.234,90**.
 
 ![Saldo das transações válidas de janeiro a abril de 2026. Fevereiro foi o único mês com saldo negativo.](grafico.png)
 
-Neste desafio da Rocketseat, usei Python para validar um extrato fictício do ClearBank, calcular o saldo de cada mês e identificar as transações que merecem conferência. O extrato reúne quatro clientes. Para saber quanto cada um tinha em conta, eu precisaria separar as movimentações por cliente e conhecer o saldo inicial de cada um.
+Esse resultado diz respeito ao conjunto das movimentações. Para saber se algum dos quatro clientes ficou com a conta no vermelho, seria preciso separar os lançamentos por cliente e conhecer o saldo inicial de cada um.
 
 ## O que entrou na conta
 
